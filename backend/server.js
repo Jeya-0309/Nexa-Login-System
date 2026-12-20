@@ -6,7 +6,7 @@ require("dotenv").config();
 const app = express();
 
 app.use(cors({
-  origin: "https://frontend-phi-one-34.vercel.app"
+  origin: "https://nexa-login-system-lk2ut60dp-jeyapriya3377-9997.vercel.app/"
 }));
 
 app.use(express.json());
