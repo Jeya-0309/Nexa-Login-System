@@ -36,7 +36,7 @@ function Login() {
       setLoading(true);
 
       const response = await axios.post(
-        "http://localhost:5000/api/login",
+        " https://nexa-login-system.onrender.com/api/login",
         { email, password }
       );
 
