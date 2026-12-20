@@ -4,9 +4,11 @@ const cors = require("cors");
 require("dotenv").config();
 
 const app = express();
-
 app.use(cors({
-  origin: "https://nexa-login-system-lk2ut60dp-jeyapriya3377-9997.vercel.app/"
+  origin: [
+    "https://nexa-login-system.vercel.app",
+    "https://nexa-login-system-lk2ut60dp-jeyapriya3377-9997.vercel.app"
+  ]
 }));
 
 app.use(express.json());
