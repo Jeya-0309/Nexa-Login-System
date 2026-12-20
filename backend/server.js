@@ -6,7 +6,7 @@ require("dotenv").config();
 const app = express();
 
 app.use(cors({
-  origin: "http://localhost:5173"
+  origin: "https://frontend-phi-one-34.vercel.app/"
 }));
 
 app.use(express.json());
